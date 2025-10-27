@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Room - Video Call</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Welcome, <span id="user"></span></h2>
+  <input id="roomInput" placeholder="Room ID">
+  <button onclick="createRoom()">Create Room</button>
+  <button onclick="joinRoom()">Join Room</button>
+
+  <div id="video-grid"></div>
+
+  <div id="controls" style="display:none;">
+    <button onclick="toggleMic()">🎤 Mic</button>
+    <button onclick="toggleVideo()">📷 Video</button>
+    <button onclick="raiseHand()">✋ Raise Hand</button>
+    <button class="hangup" onclick="hangUp()">🔴 Hang Up</button>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
